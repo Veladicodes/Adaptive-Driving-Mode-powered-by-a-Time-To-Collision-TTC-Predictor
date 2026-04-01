@@ -1,0 +1,42 @@
+fuzzy/sudden_braking
+  min_gap=6.61m
+  time_below_safe=12.0s
+  collision=False
+  mean_jerk=0.5896
+  response_time=3.30 s
+
+pid/sudden_braking
+  min_gap=8.59m
+  time_below_safe=41.7s
+  collision=False
+  mean_jerk=0.4393
+  response_time=0.05 s
+
+fuzzy/stop_and_go
+  min_gap=9.59m
+  time_below_safe=21.3s
+  collision=False
+  mean_jerk=0.4952
+  response_time=3.30 s
+
+pid/stop_and_go
+  min_gap=10.12m
+  time_below_safe=36.2s
+  collision=False
+  mean_jerk=0.338
+  response_time=0.05 s
+
+fuzzy/constant_speed
+  min_gap=13.19m
+  time_below_safe=3.4s
+  collision=False
+  mean_jerk=0.2082
+  response_time=3.30 s
+
+pid/constant_speed
+  min_gap=13.29m
+  time_below_safe=48.8s
+  collision=False
+  mean_jerk=0.1499
+  response_time=0.05 s
+

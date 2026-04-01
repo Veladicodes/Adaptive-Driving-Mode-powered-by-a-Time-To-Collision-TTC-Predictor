@@ -1,0 +1,45 @@
+﻿======================================================================
+  BASELINE DIAGNOSTICS ù ACC Simulation
+======================================================================
+python : Traceback 
+(most recent call 
+last):
+At line:1 char:1
++ python _baseline_dia
+gnostics.py 2>&1 | 
+Out-File -FilePath 
+_diag_outpu ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (Traceback    
+ (most recent call    
+ last)::String) [    
+], RemoteExceptio    n
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+  File "D:\softcomputi
+ng\_baseline_diagnosti
+cs.py", line 54, in 
+<module>
+    print(f"\n{'\u2500
+'*70}")
+  File "C:\Python311\L
+ib\encodings\cp1252.py
+", line 19, in encode
+    return codecs.char
+map_encode(input,self.
+errors,encoding_table)
+[0]
+           ^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't 
+encode characters in 
+position 2-71: 
+character maps to 
+<undefined>

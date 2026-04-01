@@ -1,0 +1,4 @@
+﻿[ 7.5s] [TTC: 5.0s] Mode: NORMAL -> SAFE
+[11.5s] [TTC: 5.1s] Mode: SAFE -> NORMAL
+[11.6s] [TTC: 5.4s] Mode: NORMAL -> SAFE
+[15.0s] [TTC:  inf] Mode: SAFE -> NORMAL
